@@ -12,18 +12,13 @@ class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
-        setContentView(R.layout.activity_main)
+        setContentView(R.layout.activity_main_nested_layouts)
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
-//        val labelka=findViewById<TextView>(R.id.labelka);
-//        val przycisk=findViewById<Button>(R.id.pzycisk);
-//
-//        przycisk.setOnClickListener {
-//            labelka.text="Żegnaj Świecie.";
-//        }
+
 
     }
 }
